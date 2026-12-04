@@ -36,9 +36,7 @@ function getInitialTheme() {
     return savedTheme
   }
 
-  return window.matchMedia("(prefers-color-scheme: dark)").matches
-    ? "dark"
-    : "light"
+  return "light"
 }
 
 /* Function: Toggles the theme of the website with the current theme state and css. */
