@@ -5,7 +5,6 @@ build/
 .env*
 .vite/
 vite.config.*.timestamp-*
-vite.figma.config.ts
 *.tsbuildinfo
 *-debug.log*
 .claude-replay.*
